@@ -1,1 +1,1 @@
-{"name":"Colouring","short_name":"Colouring","start_url":"./","scope":"./","display":"standalone","background_color":"#f7f3ff","theme_color":"#7857dc","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
+{"name":"Colouring","short_name":"Colouring","start_url":"./","scope":"./","display":"standalone","background_color":"#f7f3ff","theme_color":"#7857dc","icons":[{"src":"icon.svg?v=3.20","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
